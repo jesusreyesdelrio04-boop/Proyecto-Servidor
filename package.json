@@ -1,0 +1,24 @@
+{
+  "name": "firebase",
+  "version": "1.0.0",
+  "description": "Este proyecto maneja una base de datos en firebase",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "firebase",
+    "base",
+    "de",
+    "datos",
+    "nosql"
+  ],
+  "author": "Jesus Reyes",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "firebase": "^12.12.0",
+    "firebase-admin": "^13.8.0",
+    "git": "^0.1.5"
+  }
+}
